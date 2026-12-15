@@ -1,0 +1,15 @@
+case,solver,status,unserved_energy_permitted
+BASE_FLEX,HiGHS 1.16.0,Optimal,yes
+FLAT_FLEX,HiGHS 1.16.0,Optimal,yes
+LIFE_FLEX,HiGHS 1.16.0,Optimal,yes
+ENERGY_ONLY25,HiGHS 1.16.0,Optimal,yes
+FLAT_COHORT,HiGHS 1.16.0,Optimal,yes
+RAMP3,HiGHS 1.16.0,Optimal,yes
+SHIFT30,HiGHS 1.16.0,Optimal,yes
+STEP20,HiGHS 1.16.0,Optimal,yes
+STEP25,HiGHS 1.16.0,Optimal,yes
+STEP30,HiGHS 1.16.0,Optimal,yes
+STEP32,HiGHS 1.16.0,Optimal,yes
+STEP35,HiGHS 1.16.0,Optimal,yes
+RAMP_TAPER25,HiGHS 1.16.0,Optimal,yes
+TAPER25,HiGHS 1.16.0,Optimal,yes

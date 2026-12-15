@@ -1,0 +1,51 @@
+{
+  "annual_PJ_summed": {
+    "BASE_FLEX": 67623.7968,
+    "FLAT_FLEX": 67694.595119999,
+    "LIFE_FLEX": 67694.59512
+  },
+  "import_cap_peak_GW": {
+    "2026": 0.5,
+    "2027\u201340": 0.5
+  },
+  "import_USD25_MWh": 250,
+  "dr_caps_GW": {
+    "2026": 0,
+    "future_summer": 1.5,
+    "future_other": 1
+  },
+  "dr_USD25_MWh": 500,
+  "storage_GW": {
+    "2026": 4.5,
+    "2027\u201340": 3
+  },
+  "storage_round_trip_eff": 0.75,
+  "storage_max_GWh_per_represented_monthly_stress_sequence": {
+    "2026": 13.5,
+    "2027\u201340": 9
+  },
+  "storage_eligibility": "nighttime charging; discharge only in individually represented one-hour peak slices; same-month energy pairing, no chronology or carryover",
+  "earliest_generic_in_service_year": {
+    "GASCT": 2030,
+    "GASCC": 2031
+  },
+  "sources": [
+    "https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2026/20260506-powering-reliability-through-market-design.pdf#page=5"
+  ],
+  "first_year_dispatch_start_month": {
+    "GASCT": 9,
+    "GASCC": 3
+  },
+  "model": "TIMES-OS 1.5.0",
+  "solver": "HiGHS 1.16.0",
+  "runtime": "Julia 1.13.4",
+  "currency": "real 2025 USD",
+  "discount_rate": 0.045,
+  "modeled_years": [
+    2026,
+    2040
+  ],
+  "annual_slice_hours": 8760,
+  "annual_slice_count": 67,
+  "scope": "Matched commissioning-month cases only. See README for cohort assumptions."
+}
