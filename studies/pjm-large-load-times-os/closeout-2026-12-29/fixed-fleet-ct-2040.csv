@@ -1,0 +1,4 @@
+fleet,scenario,year,process,installed_GW,output_TWh,calendar_capacity_factor,actual_peak_output_GW
+Flat fleet locked,Flat,2040,GASCTQ,1.853600001,3.348047782469446,0.20619186190954128,1.6443612359734938
+Flat fleet locked,Peak + energy decline,2040,GASCTQ,1.853600001,1.6173106524196967,0.09960320651773599,1.6443612359734938
+Flat fleet locked,Energy-only decline,2040,GASCTQ,1.853600001,1.6238878417959521,0.1000082673208472,1.6443612359734938

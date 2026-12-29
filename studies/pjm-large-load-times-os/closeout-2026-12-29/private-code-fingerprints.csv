@@ -1,0 +1,11 @@
+role,filename,sha256,availability
+transition-flex preparation,prepare.py,94aded366d8ed4fddfe14346f0545db301a72085bc4dfc4b029fa254ee00d493,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+transition-flex input audit,check_pre.py,a5dfcdc8efe66709e43a6482e73797dc85bb0b61b3c539fec74acf9790f076a9,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+transition-flex raw solution audit,audit_solve_recovery.py,490d88b54c9ca0843ef78becb64f2c712384e0a0a89a91c5679be0a8c168dd0a,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+transition-flex hydro audit,check_hydroflex_post.py,0b805ba8ea69e91fd81b060192e086efc94a495d5bea325dbd760173267aa102,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+transition-flex batch driver,solve_batch.jl,5e15625d3fa8969bc0d96e49e0c8d4540e687ede31233f768b64873ab9b1194b,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+freeze preparation,prepare.py,8e5714a700df45b7cb9b62ee3a40fe8299abcf71253ebae5bcf8a4388320df2e,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+freeze pre-audit,check_freeze_pre.py,c288e9df91297d0426707b55f1e02f56e78e0cf0e059dc438e8f98f81b254f5c,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+freeze post-audit,check_freeze_post.py,2c16c49e29bea1a776bea3411ae8ed7cb7bf07e6207e462ecb5afa5a6cc19e17,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+freeze cost-service analysis,analyze.py,a4e6d157267296576e76e144af0103b7eb4d4a61fdb68bb56d0f1e149db47505,private archived code; depends on archived decks and restricted/unresolved upstream inputs
+historical replay preparation,prepare.py,baa3bb31531d3d3cb30c5e8ac5a997b79fb4fba9d605d8d80746e04060986e80,private archived code; depends on archived decks and restricted/unresolved upstream inputs

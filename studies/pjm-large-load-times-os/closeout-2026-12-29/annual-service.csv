@@ -1,0 +1,91 @@
+fleet,scenario,year,unserved_GWh,worst_slice_deficit_GW
+Foresight-optimized,Flat,2026,0.0,0.0
+Foresight-optimized,Flat,2027,0.0,0.0
+Foresight-optimized,Flat,2028,0.0,0.0
+Foresight-optimized,Flat,2029,0.8538984481534515,0.8538984481534515
+Foresight-optimized,Flat,2030,44.55762027421799,1.4852540091405997
+Foresight-optimized,Flat,2031,6.019540942848305,5.216575750124621
+Foresight-optimized,Flat,2032,0.0,0.0
+Foresight-optimized,Flat,2033,0.0,0.0
+Foresight-optimized,Flat,2034,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Flat,2035,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Flat,2036,0.0,0.0
+Foresight-optimized,Flat,2037,0.0,0.0
+Foresight-optimized,Flat,2038,0.0,0.0
+Foresight-optimized,Flat,2039,0.0,0.0
+Foresight-optimized,Flat,2040,0.0,0.0
+Foresight-optimized,Peak + energy decline,2026,0.0,0.0
+Foresight-optimized,Peak + energy decline,2027,0.0,0.0
+Foresight-optimized,Peak + energy decline,2028,0.0,0.0
+Foresight-optimized,Peak + energy decline,2029,0.8538984481534515,0.8538984481534515
+Foresight-optimized,Peak + energy decline,2030,44.55762027421799,1.4852540091405997
+Foresight-optimized,Peak + energy decline,2031,6.019540942848305,5.216575750124621
+Foresight-optimized,Peak + energy decline,2032,0.0,0.0
+Foresight-optimized,Peak + energy decline,2033,0.0,0.0
+Foresight-optimized,Peak + energy decline,2034,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Peak + energy decline,2035,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Peak + energy decline,2036,0.0,0.0
+Foresight-optimized,Peak + energy decline,2037,0.0,0.0
+Foresight-optimized,Peak + energy decline,2038,0.0,0.0
+Foresight-optimized,Peak + energy decline,2039,0.0,0.0
+Foresight-optimized,Peak + energy decline,2040,0.0,0.0
+Foresight-optimized,Energy-only decline,2026,0.0,0.0
+Foresight-optimized,Energy-only decline,2027,0.0,0.0
+Foresight-optimized,Energy-only decline,2028,0.0,0.0
+Foresight-optimized,Energy-only decline,2029,0.8538984480479532,0.8538984480479532
+Foresight-optimized,Energy-only decline,2030,44.55762028356772,1.4852540094522575
+Foresight-optimized,Energy-only decline,2031,6.01954094283696,5.216575750111492
+Foresight-optimized,Energy-only decline,2032,0.0,0.0
+Foresight-optimized,Energy-only decline,2033,0.0,0.0
+Foresight-optimized,Energy-only decline,2034,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Energy-only decline,2035,2.777777777777778e-07,2.777777777777778e-07
+Foresight-optimized,Energy-only decline,2036,0.0,0.0
+Foresight-optimized,Energy-only decline,2037,0.0,0.0
+Foresight-optimized,Energy-only decline,2038,0.0,0.0
+Foresight-optimized,Energy-only decline,2039,0.0,0.0
+Foresight-optimized,Energy-only decline,2040,0.0,0.0
+Flat fleet locked,Flat,2026,0.0,0.0
+Flat fleet locked,Flat,2027,0.0,0.0
+Flat fleet locked,Flat,2028,0.0,0.0
+Flat fleet locked,Flat,2029,0.8538984481534476,0.8538984481534476
+Flat fleet locked,Flat,2030,44.55762027063277,1.4852540090210924
+Flat fleet locked,Flat,2031,6.019540942848272,5.2165757501245995
+Flat fleet locked,Flat,2032,0.0,0.0
+Flat fleet locked,Flat,2033,0.0,0.0
+Flat fleet locked,Flat,2034,0.0,0.0
+Flat fleet locked,Flat,2035,0.0,0.0
+Flat fleet locked,Flat,2036,0.0,0.0
+Flat fleet locked,Flat,2037,0.0,0.0
+Flat fleet locked,Flat,2038,0.0,0.0
+Flat fleet locked,Flat,2039,0.0,0.0
+Flat fleet locked,Flat,2040,0.0,0.0
+Flat fleet locked,Peak + energy decline,2026,0.0,0.0
+Flat fleet locked,Peak + energy decline,2027,0.0,0.0
+Flat fleet locked,Peak + energy decline,2028,0.0,0.0
+Flat fleet locked,Peak + energy decline,2029,0.8538984481534476,0.8538984481534476
+Flat fleet locked,Peak + energy decline,2030,44.55762027063277,1.4852540090210924
+Flat fleet locked,Peak + energy decline,2031,6.019540942848272,5.2165757501245995
+Flat fleet locked,Peak + energy decline,2032,0.0,0.0
+Flat fleet locked,Peak + energy decline,2033,0.0,0.0
+Flat fleet locked,Peak + energy decline,2034,0.0,0.0
+Flat fleet locked,Peak + energy decline,2035,0.0,0.0
+Flat fleet locked,Peak + energy decline,2036,0.0,0.0
+Flat fleet locked,Peak + energy decline,2037,0.0,0.0
+Flat fleet locked,Peak + energy decline,2038,0.0,0.0
+Flat fleet locked,Peak + energy decline,2039,0.0,0.0
+Flat fleet locked,Peak + energy decline,2040,0.0,0.0
+Flat fleet locked,Energy-only decline,2026,0.0,0.0
+Flat fleet locked,Energy-only decline,2027,0.0,0.0
+Flat fleet locked,Energy-only decline,2028,0.0,0.0
+Flat fleet locked,Energy-only decline,2029,0.8538984481534476,0.8538984481534476
+Flat fleet locked,Energy-only decline,2030,44.55762027063277,1.4852540090210924
+Flat fleet locked,Energy-only decline,2031,6.019540942848272,5.2165757501245995
+Flat fleet locked,Energy-only decline,2032,0.0,0.0
+Flat fleet locked,Energy-only decline,2033,0.0,0.0
+Flat fleet locked,Energy-only decline,2034,0.0,0.0
+Flat fleet locked,Energy-only decline,2035,0.0,0.0
+Flat fleet locked,Energy-only decline,2036,0.0,0.0
+Flat fleet locked,Energy-only decline,2037,0.0,0.0
+Flat fleet locked,Energy-only decline,2038,0.0,0.0
+Flat fleet locked,Energy-only decline,2039,0.0,0.0
+Flat fleet locked,Energy-only decline,2040,0.0,0.0
